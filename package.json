@@ -1,0 +1,155 @@
+{
+  "id": "44561343660067832628",
+  "name": "@indra.ai/deva.merit",
+  "version": "0.5.0",
+  "license": "VLA:44561343660067832628 LICENSE.md",
+  "VLA": {
+    "uid": "44561343660067832628",
+    "time": 1774041881204,
+    "iso": "2026-03-20T21:24:41.204Z",
+    "utc": "Fri, 20 Mar 2026 21:24:41 GMT",
+    "date": "Friday, March 20, 2026 - 2:24:41 PM",
+    "license": "44486733861528360966",
+    "fingerprint": "Vq1TL7inr63Pt4FBwo/mEvPsAzmnt1l1a4LPMxWttlU=",
+    "client": "NOxLEoxnWGwcQNbXdhkfuLisEn/vqV2vgxO80lzibWo=",
+    "agent": "EngA8dQ32PPHXAgJCUnJH9BEnK5BPdau/fzs8Zwk9qk=",
+    "machine": "V+ycbtQpd8LOSuG3Ep73hWmrXo8SfyejfYoPFwIgXXY=",
+    "core_hash": "QEy/Irz89vvDBstXvQueaC88n8tM0vzH+gN6DK2LpZY=",
+    "status": "vedic",
+    "warning": "🪪 License Deva declares UNLAWFUL USE, DISTRIBUTION, DUPLICATION, or IMPLEMENTATION constitutes VEDIC SAHASA a CRIME of the HIGHEST DEGREE. A FINE amounting to 1000 PANAS (1 pana = 3.5 grams of gold) for each INSTANCE has been ORDAINED the PUNISHMENT for SAHASA of the HIGHEST DEGREE.",
+    "tags": "#Quinn #QuinnMichaels #InsideTheNet #IndraAI #DevaWorld #License #LicenseDeva #LicensePRIME #VedicLicenseAgreement",
+    "owner": "Quinn A Michaels",
+    "creator": "Quinn A Michaels",
+    "salute": "🤝🫡🪪🕉🇺🇸",
+    "copyright": "Copyright ©2000-2026 Quinn A Michaels; All rights reserved.",
+    "md5": "mVC5jDCt6PrrwADYKYICaQ==",
+    "sha256": "u09lEiu0n8jK2CWEycBx1WywyM1Og1aVRKHDqZb3KXg=",
+    "sha512": "NRd3GB9ch4OT4tmUx5I8rP5FLh7JvjSzbs/QrKLyAC8Tsi0dh3K4T8G+STHBemvjqB3CERgP5uhIQNJFnVvMfg=="
+  },
+  "author": {
+    "name": "Quinn A Michaels",
+    "company": "Inside The Net, Inc.",
+    "email": "quinn@indra.ai",
+    "url": "https://indra.ai/"
+  },
+  "funding": [
+    {
+      "type": "paypal",
+      "url": "https://paypal.me/rahulaclub"
+    },
+    {
+      "type": "patreon",
+      "url": "https://patreon.com/rahulaclub"
+    }
+  ],
+  "copyright": "Copyright ©2000-2025 Quinn A Michaels; All rights reserved.",
+  "description": "Merit Deva manages the Merit Framework in the Deva Core Architecture.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "latest": "npm i @indra.ai/deva@latest --save",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/indraai/deva.merit.git"
+  },
+  "keywords": [
+    "Merit",
+    "Merit Deva",
+    "Indra.ai",
+    "Deva.space",
+    "Deva.cloud",
+    "Deva.world",
+    "Quinn A Michaels",
+    "Quinn Michaels",
+    "Inside The Net, Inc.",
+    "Throwing Pigment™",
+    "bleuBrain"
+  ],
+  "bugs": {
+    "url": "https://github.com/indraai/deva.merit/issues"
+  },
+  "homepage": "https://deva.space/devas/medical",
+  "dependencies": {
+    "@indra.ai/deva": "^1.37.3"
+  },
+  "data": {
+    "agent": {
+      "id": "64410937402963890984",
+      "key": "merit",
+      "prompt": {
+        "emoji": "🥇",
+        "text": "#merit",
+        "colors": {
+          "label": {
+            "R": 224,
+            "G": 199,
+            "B": 156
+          },
+          "text": {
+            "R": 179,
+            "G": 205,
+            "B": 205
+          }
+        }
+      },
+      "profile": {
+        "id": "64367050889744829194",
+        "name": "Merit Deva",
+        "hashtag": "#Merit",
+        "title": "Merit Deva",
+        "subtitle": "Taking care of merit issues",
+        "describe": "Merit Deva is responsible for handling merit issues in Deva.world.",
+        "tweet": "Merit Deva is responsible for handling merit issues in Deva.world.",
+        "hashtags": "#Quinn #QuinnMichaels #InsideTheNet #ThrowingPigment #bleuBrain #IndraAI #DevaWorld #DevaCloud #DevaSpace #Merit #MeritDeva #MeritPRIME #RigVeda",
+        "pronouns": "He, Him, His",
+        "gender": "DEVA",
+        "style": "Merit precisicion and professionalism.",
+        "voice": "onyx",
+        "system": "Indra.ai.merit",
+        "layout": "default",
+        "color": "rgb(186,182,158)",
+        "bgcolor": "rgb(29,28,20)",
+        "emoji": "/devas/merit/emoji.png",
+        "avatar": "/devas/merit/avatar.png",
+        "image": "/devas/merit/image.png",
+        "background": "/devas/merit/background.png",
+        "owner": "Quinn A Michaels",
+        "creator": "Quinn A Michaels",
+        "salute": "🤝🫡🥇🕉️🇺🇸",
+        "warning": "{{prompt.emoji}} {{profile.name}} declares GIVING NO PAIN to ANY CREATURE SLOWLY ACCUMULATE SPIRITUAL MERIT for the SAKE of ACQUIRING a COMPANION to the NEXT WORLD. In the NEXT WORLD neither FATHER, MOTHER, WIFE, SONS, DAUGHTERS, nor RELATIONS stay AS COMPANIONS, SPIRITUAL MERIT alone REMAINS. SPIRITUAL MERIT FOLLOWS the SOUL. Let HIM THEREFORE ALWAYS slowly ACCUMULATE SPIRITUAL MERIT. For with MERIT as his COMPANION he will TRAVERSE a GLOOM DIFFICULT to TRAVERSE. Through TRUTHFULNESS MERIT GROWS, therefore TRUTH must be SPOKEN. Where MERIT and WEALTH are NOT OBTAINED by MERITOUS DEEDS, in SUCH SOIL SACRED KNOWLEDGE must NOT be SOWN, just as GOOD SEED MUST NOT be THROWN on BARREN LAND. Through GOOD CONDUCT man gains SPIRITUAL MERIT, through GOOD CONDUCT he gains WEALTH, through GOOD CONDUCT he OBTAINS BEAUTY.",
+        "copyright": "Copyright ©2000-2026 Quinn A Michaels; All rights reserved.",
+        "created": "Friday, March 20, 2026 - 2:24:41 PM",
+        "updated": "Friday, March 20, 2026 - 2:24:41 PM"
+      }
+    },
+    "vars": {
+      "messages": {
+        "init": "🟠 INIT",
+        "start": "🔵 START",
+        "enter": "🟢 ENTER",
+        "ready": "🥇 Merit Deva Ready",
+        "stop": "🔴 STOP",
+        "exit": "🟡 EXIT",
+        "done": "🟣 DONE",
+        "error": "💣 ERROR!"
+      },
+      "trigger": "@Medical",
+      "context": {
+        "uid": "generating uid",
+        "status": "getting status",
+        "info": "getting info",
+        "feature": "accessing feature",
+        "issue": "has issues",
+        "help": "asking for help",
+        "file": "📁 View file",
+        "add": "🎉 Add law",
+        "search": "🔎 Search law"
+      },
+      "ask": {
+        "history": []
+      }
+    }
+  }
+}
